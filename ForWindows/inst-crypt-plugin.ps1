@@ -112,7 +112,7 @@ function GetExeArchByIndex {
 	            Write-Error "PE signature not found"
 	            return $null
         	}
-        # read machine (2 байта после "PE")
+        # read machine (2 bytes after "PE")
         $machine = $reader.ReadUInt16()
         # determine architecture
         $architecture = switch ($machine) {
